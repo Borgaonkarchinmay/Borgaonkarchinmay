@@ -25,7 +25,7 @@ Software Engineer @ Ayaan Autonomous Systems | PICT Alumni
 I'm mostly writing **C++** and **Python**. Recently I migrated an autonomous navigation package from ROS1 to ROS2. Day to day, I enjoy understanding how the pieces of a software /   system are built, how they communicate, and why they sometimes don't.
 
 - 🔭 Currently exploring: **distributed systems** and **networking fundamentals**
-- 🛠️ Day to day: C++ / Python, ROS, Linux, logging & debugging, monitoring
+- 🛠️ Day to day: C++ / Python, ROS, Linux, SITL, HITL, logging & debugging, monitoring
 - 🌱 Learning approach: building small things to understand big systems better
 
 ---
