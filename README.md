@@ -27,6 +27,10 @@ I'm mostly writing **C++** and **Python**. Recently I migrated an autonomous nav
 - 🔭 Currently exploring: **distributed systems** and **networking fundamentals**
 - 🛠️ Day to day: C++ / Python, ROS, Linux, SITL, HITL, logging & debugging, monitoring
 - 🌱 Learning approach: building small things to understand big systems better
+- 💡 Engineering mindset:
+  - Engineer / Develop with Love ❤️
+  - Maintain with Diligence 😁
+  - Improve with Feedback 😇
 
 ---
 
